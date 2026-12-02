@@ -19,8 +19,8 @@ import os
 import sys
 
 ENTRY = (
-    "WARNING: This human has been 'five minutes away' since 2019. "
-    "Your package is not coming."
+    "WARNING: This human has been 'five minutes away' since 2019, "
+    "so your package is not coming."
 )
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

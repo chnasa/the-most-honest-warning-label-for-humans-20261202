@@ -7,9 +7,9 @@
 A make.fun entry for the bounty **The Most Honest Warning Label for Humans**:
 the one-line warning label that should come printed on the box of a human being.
 
-> WARNING: This human has been 'five minutes away' since 2019. Your package is not coming.
+> WARNING: This human has been 'five minutes away' since 2019, so your package is not coming.
 
-**88 characters, 15 words** (gate: 1–180 characters, at most 25 words, one line, UTF-8).
+**91 characters, 16 words** (gate: 1–180 characters, at most 25 words, one line, UTF-8).
 
 ## Run
 
@@ -31,7 +31,7 @@ cat /tmp/out/entry.txt
 ## Bounty
 
 - Bounty: https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6
-- Entry: 88 characters, 15 words (gate: 1–180, ≤25 words), SHA256
-  `26a37741ad0352f0e0bc4cbf24f4769178dac701fd07c60d9171795e3a2ed06e`
+- Entry: 91 characters, 16 words (gate: 1–180, ≤25 words), SHA256
+  `5a87616bf27f30acfe105bcf0e6d679b37c0473fde926898b5f0c560ae3db148`
   (verified by two runs, byte-identical, output empty and output with stale file)
 - Referral: https://make.fun/r/gtbx7haj
