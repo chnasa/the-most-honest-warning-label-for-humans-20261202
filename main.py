@@ -20,7 +20,7 @@ import sys
 
 ENTRY = (
     "WARNING: This human has been 'five minutes away' since 2019. "
-    "Allow extra time for all deliveries."
+    "Your package is not coming."
 )
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
